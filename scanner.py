@@ -371,9 +371,9 @@ def check_vulnerability(host: str, timeout: int = 10, verify_ssl: bool = True, f
         # Ensure path starts with /
         if not path.startswith("/"):
             path = "/" + path
-        
+
         test_url = f"{host}{path}"
-        
+
         # First, test the path
         result["tested_url"] = test_url
         result["final_url"] = test_url

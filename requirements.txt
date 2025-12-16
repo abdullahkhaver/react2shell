@@ -5,3 +5,4 @@ argparse
 sys
 re
 urllib.parse
+pyfiglet
